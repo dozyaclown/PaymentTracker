@@ -1,0 +1,26 @@
+# Сборка
+bin/
+obj/
+publish/
+artifacts/
+TestResults/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider / VS Code
+.idea/
+.vscode/
+
+# Локальные данные и логи
+*.db
+*.db-shm
+*.db-wal
+*.log
+
+# Прочее
+*.tmp
